@@ -97,7 +97,7 @@ const TROPHIES = {
       note: ['AP from the Manticore', 'очки за Мантикору'] },
   ],
   Jorgrim: [
-    { key: 'boss', attr: 3,
+    { key: 'boss', attr: 4,
       label: ['Bonus points for boss trophies', 'Очки за трофеи боссов'],
       note: ['bonus AP from boss trophies', 'очки за трофеи боссов'] },
   ],
@@ -137,13 +137,13 @@ const DIRWIN_BRANCH = 'survival';
 
 // Махир - за ветки, а не за отдельные навыки: как только в ветке выучено
 // шесть навыков, она приносит одно очко способностей. Веток, которые могут
-// заплатить, не больше пяти, и очка атрибутов среди наград нет.
+// заплатить, не больше шести, и очка атрибутов среди наград нет.
 //
 // В перке (o_perk_lifelong_journey) это `categorySkillsOpenNonStart == 6` под
-// проверками `SkillsOpened < 5` и «эта ветка ещё не платила»; стартовые навыки
+// проверками `SkillsOpened < 6` и «эта ветка ещё не платила»; стартовые навыки
 // в счёт не идут - на то и NonStart.
 const MAHIR_PER_BRANCH = 6;
-const MAHIR_MAX_BRANCHES = 5;
+const MAHIR_MAX_BRANCHES = 6;
 
 // Потолок атрибута. Игра говорит об этом прямо в описании: «Макс. значение
 // силы - 30 ед.»
